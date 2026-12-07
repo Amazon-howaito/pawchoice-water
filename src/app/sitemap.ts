@@ -18,6 +18,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...products.map((p) => ({ url: sitemapUrl(`/water-fountains/${p.slug}`), lastModified: p.checkedAt })),
     ...conditions.filter((c) => c.status === "active").map((c) => ({ url: sitemapUrl(`/water-fountains/${c.slug}`), lastModified: updatedConditions.has(c.slug) ? "2026-12-07" : "2026-08-27" })),
     ...waterGuides.map((guide) => ({ url: sitemapUrl(`/water-fountains/guides/${guide.slug}`), lastModified: updatedGuides.has(guide.slug) ? "2026-12-07" : "2026-09-03" })),
-    ...comparisons.map((comparison) => ({ url: sitemapUrl(`/water-fountains/vs/${comparison.slug}`), lastModified: "2026-11-23" })),
+    ...comparisons.map((comparison) => ({ url: sitemapUrl(`/water-fountains/vs/${comparison.slug}`), lastModified: "2026-12-07" })),
   ];
 }
