@@ -2,6 +2,45 @@ export type WaterGuide = { slug: string; title: string; description: string; ans
 
 export const waterGuides: WaterGuide[] = [
   {
+    slug: "water-level-auto-stop",
+    title: "ペット給水器の水位通知と自動停止｜水切れ前に知らせる仕組みの確認方法",
+    description: "ペット給水器の水位通知と自動停止を、ランプ・水位窓・自動停止の違いと掲載9商品の確認状況から解説します。",
+    answer: "水位通知と自動停止は別の機能です。ランプや水位窓で水の少なさを知らせる仕組みと、水が少なくなったときにポンプを止める仕組みを分けて確認します。",
+    conclusion: "掲載商品で水位低下の通知方法を確認できるのは、ELECOMのWD01・WD02（赤色ランプ）、PETKIT P4103S（水不足インジケータ）、GEX グラッシーR（水位低下通知）です。自動停止を確認できるのはGEXのセラモ・ウェル・グラッシーRとPETKITの2機種です。WD03・P4108・ハローの通知方法は未確認のまま扱います。",
+    sections: [
+      { heading: "水位通知と自動停止は別の機能", paragraphs: ["水位通知は、水が少なくなったことをランプや表示で知らせる仕組みです。自動停止は、水位が下がったときにポンプの空運転を防ぐために運転を止める仕組みです。両方が揃う商品もあれば、片方だけ確認できる商品もあり、どちらも未確認の商品もあります。名称が似ていても同じ機能とは限らないため、商品詳細の項目を分けて確認します。"] },
+      {
+        heading: "掲載商品の確認状況",
+        paragraphs: ["公式情報で確認できた仕組みだけを並べます。未確認の項目は推測で補いません。"],
+        table: {
+          headers: ["商品", "確認済みの仕組み", "未確認の項目"],
+          rows: [
+            ["ELECOM WD01WH", "赤色ランプで水位低下を知らせる", "自動停止の有無"],
+            ["ELECOM WD02WH", "赤色ランプで水位低下を知らせる", "自動停止の有無"],
+            ["ELECOM WD03WH", "半透明タンクで水位を目視できる", "通知機能・自動停止の有無"],
+            ["PETKIT P4103S", "水不足インジケータ（青色ライト点滅）、水位低下時にポンプ自動停止", "停電時の残水"],
+            ["PETKIT P4108", "水位不足時のポンプ自動停止、停電時はトレイに60mLの水が残る（Global公式）", "通知方法、日本向け仕様や実使用時の残水量"],
+            ["GEX セラモ1.8L", "水位低下時自動停止", "通知方法"],
+            ["GEX ウェル2.5L", "水位窓、水位低下時自動停止", "ランプ等による通知方法"],
+            ["GEX グラッシーR 1.5L", "水位低下を知らせる機能を確認、自動停止", "ランプなど具体的な表示方法の詳細"],
+            ["GEX ハロー950mL", "循環停止後もボウル上の少量残水を一時利用可能", "通知方法・自動停止の有無"],
+          ],
+        },
+      },
+      { heading: "ランプ・水位窓・目視の違い", paragraphs: ["赤色ランプや青色ライトの点滅は、水位が限界に近づいたことを知らせる表示です。半透明タンクや水位窓は、自分で水位を見るための構造で、知らせる機能とは別です。表示があっても見落とす場合があり、通知のタイミングや残量の目安が公式に記載されていない場合もあります。通知方法が未確認の商品は、毎日の水位確認を運用で補います。"] },
+      { heading: "空運転を防ぐために確認すること", paragraphs: ["ポンプが水なしで動き続けると、機種によっては故障や異音の原因になる場合があります。水位低下時の自動停止の有無を、商品詳細で確認します。自動停止が確認できても、停止後にペットが飲める水が残るとは限らないため、停電時の残水とあわせて確認します。"], bullets: ["自動停止の有無と条件", "停止後に飲める残水", "水を足した後の再開手順"] },
+      { heading: "購入前のチェック項目", paragraphs: ["水位の仕組みは、次の項目を型番ごとに確認します。"], bullets: ["水位低下を知らせる方法（ランプ・通知・水位窓）", "水位低下時の自動停止の有無", "停止後に残る水と別の水皿の用意", "通知を見落とした場合の毎日の確認方法"] },
+    ],
+    relatedLinks: [
+      { href: "/water-fountains/guide", label: "給水器の総合的な選び方", note: "容量・電源・水位通知を確認" },
+      { href: "/water-fountains/guides/power-outage", label: "停電時の循環式給水器", note: "電源停止後の残水と備えを確認" },
+      { href: "/water-fountains/cordless", label: "完全コードレス条件ページ", note: "バッテリー内蔵商品の確認基準を見る" },
+      { href: "/water-fountains/elecom-pet-wd01wh", label: "ELECOM PET-WD01WH", note: "赤色ランプの仕様を確認" },
+      { href: "/water-fountains/petkit-eversweet-solo-se-p4103s", label: "PETKIT P4103S", note: "水不足インジケータと自動停止を確認" },
+      { href: "/water-fountains/compare", label: "比較リスト", note: "選んだ商品の水位仕様を比較" },
+    ],
+  },
+  {
     slug: "filter-replacement",
     title: "ペット給水器のフィルター交換頻度｜型番と公式目安の確認方法",
     description: "ペット給水器のフィルター交換頻度を、適合型番、メーカー公式目安、清掃、確認状態に分けて解説します。",
@@ -35,6 +74,7 @@ export const waterGuides: WaterGuide[] = [
     ],
     relatedLinks: [
       { href: "/water-fountains/cordless", label: "完全コードレス条件ページ", note: "確認済み商品の判定基準を見る" },
+      { href: "/water-fountains/vs/elecom-pet-wd02wh-vs-wd03wh", label: "PET-WD02WHとPET-WD03WHの1対1比較", note: "有線ベースとバッテリー内蔵を仕様で比較" },
       { href: "/water-fountains/guides/power-outage", label: "停電時の循環式給水器", note: "電源停止後の残水と備えを確認" },
       { href: "/water-fountains/elecom-pet-wd03wh", label: "ELECOM PET-WD03WH", note: "バッテリー内蔵仕様を確認" },
       { href: "/water-fountains/guides/placement", label: "給水器の置き場所", note: "電源・床濡れ・動線を一緒に確認" },
@@ -145,6 +185,7 @@ export const waterGuides: WaterGuide[] = [
     ],
     relatedLinks: [
       { href: "/water-fountains/cordless", label: "完全コードレス条件ページ", note: "バッテリー内蔵商品の確認基準を見る" },
+      { href: "/water-fountains/guides/water-level-auto-stop", label: "水位通知と自動停止", note: "水切れ前に知らせる仕組みを確認" },
       { href: "/water-fountains/elecom-pet-wd03wh", label: "ELECOM PET-WD03WH", note: "バッテリーのメーカー条件値を確認" },
       { href: "/water-fountains/guides/cordless-vs-wireless-pump", label: "電源方式の違い", note: "コードレスとポンプ構造を分けて確認" },
       { href: "https://feeder.pawchoice.jp/guides/power-outage", label: "自動給餌器の停電対策", note: "食事側の予備電源も確認" },

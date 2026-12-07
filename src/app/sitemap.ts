@@ -7,7 +7,7 @@ import { absoluteUrl } from "@/lib/site";
 
 export const dynamic = "force-static";
 const sitemapUrl = (path: string) => absoluteUrl(path === "/" ? path : `${path}/`);
-const updatedGuides = new Set(["filter-replacement", "pump-cleaning", "multi-pet", "placement"]);
+const updatedGuides = new Set(["filter-replacement", "pump-cleaning", "multi-pet", "placement", "water-level-auto-stop"]);
 const updatedConditions = new Set(["large-capacity", "cordless", "stainless"]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
