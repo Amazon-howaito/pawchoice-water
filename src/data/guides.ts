@@ -18,7 +18,7 @@ export const waterGuides: WaterGuide[] = [
       { href: "/water-fountains", label: "給水器9商品を比較", note: "フィルター型番と確認状態を見る" },
       { href: "/water-fountains/petkit-eversweet-3-pro-p4108", label: "PETKIT P4108", note: "確認済みフィルター情報を見る" },
       { href: "/water-fountains/compare", label: "比較リスト", note: "選んだ商品の仕様を比較" },
-      { href: "/water-fountains/filter-cost", label: "フィルター維持費・コスパの条件別一覧", note: "フィルター費用の確認状況で絞った一覧" },
+      { href: "/water-fountains/filter-cost", label: "フィルター維持費の条件別一覧", note: "フィルター費用の確認状況で絞った一覧" },
     ],
   },
   {
@@ -57,7 +57,7 @@ export const waterGuides: WaterGuide[] = [
       { href: "/water-fountains", label: "給水器9商品を比較", note: "洗浄可能部品の確認状態を見る" },
       { href: "/water-fountains/gex-purecrystal-well-25-cat", label: "GEX ウェル2.5L", note: "確認済みの洗浄部品を見る" },
       { href: "/water-fountains/guides/materials", label: "給水器素材の違い", note: "部品ごとの材質と手入れを確認" },
-      { href: "/water-fountains/easy-to-clean", label: "洗いやすさの条件別一覧", note: "洗浄可能部品が確認できた商品だけを集めた条件別一覧" },
+      { href: "/water-fountains/easy-to-clean", label: "洗浄可能部品の条件別一覧", note: "洗浄可能部品が確認できた商品だけを集めた条件別一覧" },
     ],
   },
   {
@@ -228,7 +228,7 @@ export const waterGuides: WaterGuide[] = [
       { href: "/water-fountains/large-capacity", label: "大容量条件ページ", note: "確認済み容量の参加条件を見る" },
       { href: "/water-fountains", label: "給水器9商品", note: "容量・飲み口・電源・フィルターを確認" },
       { href: "https://feeder.pawchoice.jp/guides/multi-pet", label: "多頭飼いの食事管理", note: "給水と給餌を別々に計画する" },
-      { href: "/water-fountains/multi-pet", label: "多頭飼いの条件別一覧", note: "多頭飼いへの適合の確認状況を示した一覧" },
+      { href: "/water-fountains/multi-pet", label: "多頭飼い対応の確認状況一覧", note: "多頭飼いへの適合の確認状況を示した一覧" },
     ],
   },
 ];
